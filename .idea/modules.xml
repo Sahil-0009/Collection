@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Anuj/Anuj.iml" filepath="$PROJECT_DIR$/Anuj/Anuj.iml" />
       <module fileurl="file://$PROJECT_DIR$/Collection.iml" filepath="$PROJECT_DIR$/Collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Navin/Navin.iml" filepath="$PROJECT_DIR$/Navin/Navin.iml" />
     </modules>
   </component>
 </project>
